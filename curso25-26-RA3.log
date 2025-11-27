@@ -1,0 +1,37 @@
+2025-11-26 09:16:42,303 [main] ERROR es.ciudadescolar.util.DbManager          - Imposible establecer conexión con la base de datos: No suitable driver found for jdbc:msql://192..168.203.77:3306/dam2_2425
+2025-11-26 09:17:15,118 [main] ERROR es.ciudadescolar.util.DbManager          - Imposible establecer conexión con la base de datos: No suitable driver found for jdbc:msql://192.168.203.77:3306/dam2_2425
+2025-11-26 09:17:34,532 [main] DEBUG es.ciudadescolar.util.DbManager          - Conexión creada satisfactoriamente.
+2025-11-26 09:49:02,346 [main] DEBUG es.ciudadescolar.util.DbManager          - Se ha ejecutado correctamente la sentencia SELECT.
+2025-11-26 09:49:02,352 [main] DEBUG es.ciudadescolar.util.DbManager          - Conexión creada satisfactoriamente.
+2025-11-26 10:05:07,777 [main] ERROR es.ciudadescolar.util.DbManager          - Imposible cargar propiedades de conexión: consexionDB.properties (El sistema no puede encontrar el archivo especificado)
+2025-11-26 10:05:09,439 [main] DEBUG es.ciudadescolar.util.DbManager          - Se ha ejecutado correctamente la sentencia SELECT.
+2025-11-26 10:05:09,444 [main] DEBUG es.ciudadescolar.util.DbManager          - Conexión creada satisfactoriamente.
+2025-11-26 10:05:43,812 [main] ERROR es.ciudadescolar.util.DbManager          - Imposible cargar propiedades de conexión: conexionDB.properties (El sistema no puede encontrar el archivo especificado)
+2025-11-26 10:05:44,532 [main] DEBUG es.ciudadescolar.util.DbManager          - Se ha ejecutado correctamente la sentencia SELECT.
+2025-11-26 10:05:44,536 [main] DEBUG es.ciudadescolar.util.DbManager          - Conexión creada satisfactoriamente.
+2025-11-26 10:06:03,456 [main] ERROR es.ciudadescolar.util.DbManager          - Imposible cargar propiedades de conexión: conexionBD.properties (El sistema no puede encontrar el archivo especificado)
+2025-11-26 10:06:03,876 [main] DEBUG es.ciudadescolar.util.DbManager          - Se ha ejecutado correctamente la sentencia SELECT.
+2025-11-26 10:06:03,880 [main] DEBUG es.ciudadescolar.util.DbManager          - Conexión creada satisfactoriamente.
+2025-11-26 10:07:10,322 [main] DEBUG es.ciudadescolar.util.DbManager          - Se ha ejecutado correctamente la sentencia SELECT.
+2025-11-26 10:07:10,328 [main] DEBUG es.ciudadescolar.util.DbManager          - Conexión creada satisfactoriamente.
+2025-11-27 09:18:21,635 [main] ERROR es.ciudadescolar.util.DbManager          - Imposible establecer conexión con la base de datos: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2025-11-27 09:19:07,939 [main] ERROR es.ciudadescolar.util.DbManager          - Imposible establecer conexión con la base de datos: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2025-11-27 09:19:45,424 [main] ERROR es.ciudadescolar.util.DbManager          - Imposible establecer conexión con la base de datos: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2025-11-27 09:20:39,752 [main] ERROR es.ciudadescolar.util.DbManager          - Imposible establecer conexión con la base de datos: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2025-11-27 09:22:03,527 [main] ERROR es.ciudadescolar.util.DbManager          - Imposible establecer conexión con la base de datos: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2025-11-27 09:23:08,914 [main] ERROR es.ciudadescolar.util.DbManager          - Imposible establecer conexión con la base de datos: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2025-11-27 09:59:10,590 [main] ERROR es.ciudadescolar.util.DbManager          - Imposible establecer conexión con la base de datos: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
