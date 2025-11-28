@@ -35,3 +35,6 @@ The last packet sent successfully to the server was 0 milliseconds ago. The driv
 2025-11-27 09:59:10,590 [main] ERROR es.ciudadescolar.util.DbManager          - Imposible establecer conexión con la base de datos: Communications link failure
 
 The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2025-11-28 13:59:49,057 [main] ERROR es.ciudadescolar.util.DbManager          - Imposible establecer conexión con la base de datos: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.

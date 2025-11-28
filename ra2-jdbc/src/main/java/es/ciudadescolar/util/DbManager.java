@@ -167,4 +167,103 @@ public class DbManager {
 
     }
 
+    public boolean altaAlumno(Alumno al) {
+        boolean status = false;
+        PreparedStatement pstNuevoAlumno = null;
+
+        if (con != null) {
+            try {
+                pstNuevoAlumno = con.prepareStatement(SQL.ALTA_NUEVO_ALUMNO);
+                pstNuevoAlumno.setInt(1, al.getExpediente());
+                pstNuevoAlumno.setString(2, al.getNombre());
+                pstNuevoAlumno.setDate(3, Date.valueOf(al.getFecha_nac()));
+                if (pstNuevoAlumno.executeUpdate() == 1) {
+                    LOG.debug("Inserción realizada correctamente: Alumno: [" + al.getExpediente() + "]");
+                    status = true;
+                }
+            } catch (SQLException ex) {
+                LOG.error("Error durante el alta del alumno: " + ex.getMessage());
+            } finally {
+                
+                if (pstNuevoAlumno != null) {
+                    try {
+                        pstNuevoAlumno.close();
+                        LOG.info("Se ha cerrado la conexión correctamente.");
+                    } catch (SQLException e) {
+                        LOG.error("Error al cerrar la conexión: " + e.getMessage());
+                    }
+                }
+
+            }
+        }
+
+        return status;
+    }
+
+    public boolean modificarNombreDeAlumno(Alumno al) {
+        boolean status = false;
+        PreparedStatement pstCambioNombreAlumno = null;
+
+        if (con != null) {
+            try {
+                pstCambioNombreAlumno = con.prepareStatement(SQL.CAMBIO_NOMBRE_ALUMNO);
+                pstCambioNombreAlumno.setString(1, al.getNombre());
+                pstCambioNombreAlumno.setInt(2, al.getExpediente());
+
+                if (pstCambioNombreAlumno.executeUpdate() == 1) {
+                    LOG.debug("Cambio realizado correctamente: Alumno: [" + al.getExpediente() + "]");
+                    status = true;
+                }
+            } catch (SQLException ex) {
+                LOG.error("Error durante el cambio del nombre del alumno: " + ex.getMessage());
+            } finally {
+                
+                if (pstCambioNombreAlumno != null) {
+                    try {
+                        pstCambioNombreAlumno.close();
+                        LOG.info("Se ha cerrado la conexión correctamente.");
+                    } catch (SQLException e) {
+                        LOG.error("Error al cerrar la conexión: " + e.getMessage());
+                    }
+                }
+
+            }
+        }
+
+        return status;
+    }
+
+    public boolean borrarAlumno(Alumno al) {
+        boolean status = false;
+        PreparedStatement pstBorrarAlumno = null;
+
+        if (con != null) {
+            try {
+                pstBorrarAlumno = con.prepareStatement(SQL.BORRAR);
+                pstBorrarAlumno.setString(1, al.getNombre());
+                pstBorrarAlumno.setInt(2, al.getExpediente());
+
+                if (pstBorrarAlumno.executeUpdate() == 1) {
+                    LOG.debug("Borradoi realizado correctamente: Alumno: [" + al.getExpediente() + "]");
+                    status = true;
+                }
+            } catch (SQLException ex) {
+                LOG.error("Error durante el borrado del alumno: " + ex.getMessage());
+            } finally {
+                
+                if (pstBorrarAlumno != null) {
+                    try {
+                        pstBorrarAlumno.close();
+                        LOG.info("Se ha cerrado la conexión correctamente.");
+                    } catch (SQLException e) {
+                        LOG.error("Error al cerrar la conexión: " + e.getMessage());
+                    }
+                }
+
+            }
+        }
+
+        return status;
+    }
+
 }

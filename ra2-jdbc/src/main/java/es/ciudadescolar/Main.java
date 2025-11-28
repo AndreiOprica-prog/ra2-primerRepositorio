@@ -1,5 +1,7 @@
 package es.ciudadescolar;
 
+import java.sql.Date;
+import java.time.LocalDate;
 import java.util.List;
 
 import org.slf4j.Logger;
@@ -30,6 +32,15 @@ public class Main {
         } else {
             LOG.warn("Alumno buscado no encontrado.");
         }
+
+        Alumno alumnoNuevo = new Alumno(3004, "David", Date.valueOf(LocalDate.of(2001, 10, 23)));
+        if (!manager.altaAlumno(alumnoNuevo)) {
+            LOG.error("No se ha podido agregar el alumno.");
+        }
+
+        Alumno alumnoX = new Alumno(3, "Francisco", Date.valueOf(LocalDate.of(2001, 10, 23)));
+        alumnoX.setNombre("Borja");
+        manager.modificarNombreDeAlumno(alumnoX);
 
 
         manager.cerrarBd();
